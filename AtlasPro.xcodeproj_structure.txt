@@ -1,0 +1,21 @@
+# Estrutura do Projeto iOS/watchOS para Xcode
+
+atlas-pro-xcode/
+├── AtlasPro/
+│   ├── AtlasProApp.swift              # Entry point
+│   ├── ContentView.swift              # iOS main view (replace com iOS-Enhanced)
+│   ├── Assets.xcassets/
+│   ├── Preview\ Content/
+│   └── Info.plist                     # Permissions
+├── AtlasPro\ Watch/
+│   ├── AtlasProApp.swift
+│   ├── ContentView.swift              # Watch main view (replace com watchOS-Enhanced)
+│   ├── Assets.xcassets/
+│   └── Preview\ Content/
+├── AtlasPro\ Watch\ Widget/
+│   └── AtlasProWidget.swift           # Complications
+├── .gitignore
+├── README.md
+└── Project.swift                      # Package description (opcional)
+
+Arquivo: AtlasPro.xcodeproj (gerado automaticamente por Xcode)
